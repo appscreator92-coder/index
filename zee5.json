@@ -54,8 +54,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
-        "keyId": "0eb977ff97634637965f5784aefb369a",
-        "key": "6150c612c37fdbd1bdd996484a7f06aa",
+        "keyId": "f5f30e5fb9444c29bcec68b04cfd7246",
+        "key": "9a93446e48b81b9c36623caffbb03d7a",
         "name": "Anmol Cinema 2",
         "id": "9624885",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AnmolCinema2",
@@ -198,8 +198,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
-        "keyId": "e3822a9690b04a43b99a6d6efe9291df",
-        "key": "da3bc6b60cccdfb4bae89999bd19c364",
+        "keyId": "55be893feda04e59aba7c41b873671a6",
+        "key": "228b73da0705a57861deeed79b9ffcb6",
         "name": "Zee Action",
         "id": "9487052",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAction",
@@ -226,7 +226,7 @@
     },
     {
         "keyId": "27b1bf9ca5a545c7a6181c0bb78ccc05",
-        "key": "efded7e0cc6f818c350fce5169d7dfdf",
+        "key": "10856365943534ad9a03db1c4ec93ad1",
         "name": "Zee Bangla HD",
         "id": "9504796",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBanglaHD",
@@ -325,7 +325,7 @@
     },
     {
         "keyId": "8c8b8c83b27e492e8194fa392215594d",
-        "key": "f4fa18da286891f6451a7de931021207",
+        "key": "87d175d049ffedbde6ec1e07388dba81",
         "name": "Zee Kannada HD",
         "id": "9624893",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeKannadaHD",
@@ -369,8 +369,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
-        "keyId": "392fe0b430b74ac496e0887fad627380",
-        "key": "f030c6e5de3f402a6427396b867ecaf7",
+        "keyId": "e6d0ebdb6a7645aa996c56f0c32887da",
+        "key": "6460e3c2a2080c9cdd3beadbdc33c481",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
@@ -442,7 +442,7 @@
     },
     {
         "keyId": "ddbda2cdfacf4ac19ba4e3226f43bfbe",
-        "key": "6f6d468ab670b348071eed00dcc24b5d",
+        "key": "424351960ee2356096e61af38a45bb4c",
         "name": "ZEE TV HD",
         "id": "9487083",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZEETVHD",
