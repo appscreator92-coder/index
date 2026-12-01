@@ -1,7 +1,7 @@
 [
     {
-        "keyId": "6e8aaae6c4454725a87c6d38505a5225",
-        "key": "71928e744105c2d526a0206fdeb42861",
+        "keyId": "8b038fd56e6a4e539dc581dc64f658fd",
+        "key": "21b106269d4cfe91adf6d3fec3638a84",
         "name": "&Pictures HD",
         "id": "9487112",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=%26PicturesHD",
@@ -9,8 +9,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd"
     },
     {
-        "keyId": "beb135bf5233413e983681b0ce3e3bc5",
-        "key": "f2b42e76271e9cb2f64f32434f681f80",
+        "keyId": "e339d9b77bf64cfd82536c3e0f3df209",
+        "key": "5eecd7ab141516d645ff627169272243",
         "name": "&Tv HD",
         "id": "9487113",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=%26TvHD",
@@ -63,8 +63,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd"
     },
     {
-        "keyId": "ffb28528f8b1442d90c833027f9c1f02",
-        "key": "fe9088dd8ec06059651a558bc1022c93",
+        "keyId": "31eea94d62e94748b4b81215c61c72f1",
+        "key": "9a50d07e82929aad2cf731ec6e2fac97",
         "name": "Big Magic",
         "id": "9624883",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=BigMagic",
@@ -90,8 +90,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_National/hls_fta/DD_National.m3u8"
     },
     {
-        "keyId": "3836f517823e42c286247a1e35b759f1",
-        "key": "cf462950b6c82337d432d4d952ca85e0",
+        "keyId": "3e2678599ee9494f9ffbc0c3fbb6544f",
+        "key": "a48e6fcad47737e626ef063fc721d3e0",
         "name": "ET Now",
         "id": "9487081",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ETNow",
@@ -162,8 +162,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8"
     },
     {
-        "keyId": "bc07a988d49941908240015df4bcf1ce",
-        "key": "0e1aec6204677fe10f2aafaf92f43060",
+        "keyId": "5152dd5304644971b67a86a1c8534515",
+        "key": "8c5ea12b47f007566c9057195af6d1fb",
         "name": "Unite8 Sports 1 HD",
         "id": "9624886",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Unite8Sports1HD",
@@ -171,8 +171,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd"
     },
     {
-        "keyId": "83b6a053dee64e10b75efc6d9f9771c6",
-        "key": "bb2b6eca6eddaec2336fd2af4a938cb8",
+        "keyId": "574ec8c0badc47a79e922385ea645675",
+        "key": "528ac65ef0be51c75371562171e52808",
         "name": "Unite8 Sports 2 HD",
         "id": "9624884",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Unite8Sports2HD",
@@ -180,8 +180,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd"
     },
     {
-        "keyId": "862bb5c3591e4a818bfc99277cbc3a4e",
-        "key": "7c34c05ee1da09be1b4d7fe662be6115",
+        "keyId": "d9fb63ee538f4762922e7a06fbcb7f69",
+        "key": "ab9950db26bc187002c4b072e6f58fb3",
         "name": "Wion",
         "id": "9487082",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Wion",
@@ -189,8 +189,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd"
     },
     {
-        "keyId": "8d96d7540c654ba0a45d97446292ec95",
-        "key": "5b86e3baed24e6f3272400311847b34f",
+        "keyId": "b670fce61dfe470882d5826dc1860b6e",
+        "key": "497343aa0dceada078b1f1347f2aff21",
         "name": "Zee 24 GHANTA",
         "id": "9487065",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zee24GHANTA",
@@ -207,8 +207,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
-        "keyId": "87433d1f05a1418985e7cabe5397db09",
-        "key": "bfcce0a4bdcc6e9375d04da9c4ba12a2",
+        "keyId": "432275dc2e574d8d85705910fd886168",
+        "key": "06b613ff047a7fd3cf21522ccb0df9ed",
         "name": "Zee Anmol",
         "id": "9487051",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmol",
@@ -216,8 +216,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd"
     },
     {
-        "keyId": "d5b6b4b86dbb4059bb7d8c50ad3e5a6d",
-        "key": "b13a5c78fb09e6f3db2bd81cd296b83d",
+        "keyId": "d52040253e3b4310b746173f8526db4a",
+        "key": "0df8033004806ca87e6ae34add3693cc",
         "name": "Zee Anmol Cinema",
         "id": "9487057",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmolCinema",
@@ -225,8 +225,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd"
     },
     {
-        "keyId": "27b1bf9ca5a545c7a6181c0bb78ccc05",
-        "key": "10856365943534ad9a03db1c4ec93ad1",
+        "keyId": "65818490dfa945e5978826386b845fe7",
+        "key": "d039b33cae6634ade7534b6846e7cb0f",
         "name": "Zee Bangla HD",
         "id": "9504796",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBanglaHD",
@@ -234,8 +234,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd"
     },
     {
-        "keyId": "956dd9f11ebe4d2ab810433866b4128f",
-        "key": "e605f5eb7062d332ebe973d0ae3e01e6",
+        "keyId": "e31c686d8e034c86abce643ec3408266",
+        "key": "76d94181efceb2158b9a900853a56672",
         "name": "Zee Bangla Sonar",
         "id": "9624894",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBanglaSonar",
@@ -243,8 +243,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd"
     },
     {
-        "keyId": "9827ec7463ef4b1396ae8e4db7db083f",
-        "key": "0049d15c17d70fa6277b900ee3a0ab1c",
+        "keyId": "be579e02adb8471eac1fd0f24559356f",
+        "key": "99ae800803bc97ede62f98b72c2df594",
         "name": "ZEE Bharat",
         "id": "9825959",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZEEBharat",
@@ -261,8 +261,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bihar_Jharkhand.mpd"
     },
     {
-        "keyId": "424bbfbf16a943549474d6da8d697944",
-        "key": "f1ba4cde69c0348fb1079c1c47930bce",
+        "keyId": "969b11ee1c2b458e801ad8c2928cb3ab",
+        "key": "025424ec5bf0af46ce7441b24d93f4c4",
         "name": "Zee Biskope",
         "id": "9624887",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBiskope",
@@ -270,8 +270,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd"
     },
     {
-        "keyId": "0b8a10d080c34379bb12ae360f759cb0",
-        "key": "8aba2a251aed38a33545de21352c0242",
+        "keyId": "ac62199d2bc0456aae8ea11c67b1a2c3",
+        "key": "8a83bc7155c4f435af64aeaeb2427a47",
         "name": "Zee Bollywood",
         "id": "9487104",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBollywood",
@@ -279,8 +279,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd"
     },
     {
-        "keyId": "f929adb2d0e2442e8a4aa2e425457048",
-        "key": "8905c2c760065ee4927faa227f35525c",
+        "keyId": "fdec85ddb129408088fa58028f69d3d4",
+        "key": "f7e20ef5bd0e18efc5bfd1b1c3b73ea9",
         "name": "Zee Business",
         "id": "9825964",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBusiness",
@@ -288,8 +288,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd"
     },
     {
-        "keyId": "669b1550010f4becbfbe78d4316f9cd5",
-        "key": "ba77881529f3c1806c2f780d751a980d",
+        "keyId": "34e375c1a71549b1b2ad5862d23ee234",
+        "key": "1de39e36072ff14ad76aeb11411dfcbf",
         "name": "Zee Cinema HD",
         "id": "9487096",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeCinemaHD",
@@ -297,8 +297,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd"
     },
     {
-        "keyId": "0c9f3ae5b54c4921bab49b88f0b8df99",
-        "key": "abd705652ba6fc8dd875fb62134a3085",
+        "keyId": "bb41cdf480334db0ae064321eddd6926",
+        "key": "b51e337fdf6ee045ac36022aa9ea1455",
         "name": "Zee Cinemalu HD",
         "id": "9624889",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeCinemaluHD",
@@ -306,8 +306,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinemalu_HD.mpd"
     },
     {
-        "keyId": "87db949131494bad9d60c5d9f61968d3",
-        "key": "0ebd04df686fe00a92cf09f9a9addae6",
+        "keyId": "c05aa9f472f14850814162cbee290e0b",
+        "key": "d10197fcc6714d18331d615bc38445ab",
         "name": "Zee Classic",
         "id": "9624882",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeClassic",
@@ -315,8 +315,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd"
     },
     {
-        "keyId": "af50c08d8dfb4a8a8e2e640416155c5d",
-        "key": "f745ac0d79f01a3a177e19c66db3728a",
+        "keyId": "eee4e5bd53084e578c09712c52cae5d3",
+        "key": "aeff08333d97eafb7e35b4144d5ee9bd",
         "name": "Zee Delhi NCR Haryana",
         "id": "9825961",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeDelhiNCRHaryana",
@@ -324,8 +324,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd"
     },
     {
-        "keyId": "8c8b8c83b27e492e8194fa392215594d",
-        "key": "87d175d049ffedbde6ec1e07388dba81",
+        "keyId": "5b48fb154744435590e60c96309abb4a",
+        "key": "ff9776726dd3172d4846dbd8928e7b76",
         "name": "Zee Kannada HD",
         "id": "9624893",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeKannadaHD",
@@ -333,8 +333,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd"
     },
     {
-        "keyId": "8a4d0b9f683e41649c2d03029899ba1a",
-        "key": "810236860eaac21da1fe4cacd934c8f4",
+        "keyId": "6e567f98438c4d62a5bf2f2a475f2e27",
+        "key": "7e9b5d79c0935321f4a59d4a781b891f",
         "name": "Zee Keralam HD",
         "id": "9624895",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeKeralamHD",
@@ -342,8 +342,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd"
     },
     {
-        "keyId": "e6d8801cea7048729fa771d5ada9f2ac",
-        "key": "6a165d8ad0d0b5134c0445330cba5694",
+        "keyId": "3c18d2f8780a4b5284a1f49d9b3ec0bd",
+        "key": "aa65484a74bc2b741a7f63ca2930ec3b",
         "name": "Zee Marathi HD",
         "id": "9504795",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeMarathiHD",
@@ -360,8 +360,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_Chattisgarh.mpd"
     },
     {
-        "keyId": "e364a3705abf48639b1ab59af8528862",
-        "key": "2b7b412134179dd6dbb6dbaa4c44bdea",
+        "keyId": "2eeeb68861f54f479e3d87f64db7390e",
+        "key": "8c44a84364690ea98e3d09e127f533a4",
         "name": "Zee News",
         "id": "9487055",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeNews",
@@ -370,7 +370,7 @@
     },
     {
         "keyId": "e6d0ebdb6a7645aa996c56f0c32887da",
-        "key": "6460e3c2a2080c9cdd3beadbdc33c481",
+        "key": "ae1dc478f9782b2c6c4cb13ad2218467",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
@@ -378,8 +378,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
-        "keyId": "d6abbe55a6464328a9826c768303b6ac",
-        "key": "91e815eb2148ced49ae95d1ffb6f4e46",
+        "keyId": "7d9af76a394e415c9dff2a6e99549c2d",
+        "key": "db4a0ad9982f4e9a5d4a6b1ccc96e484",
         "name": "Zee Punjab Haryana Himachal",
         "id": "9825965",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePunjabHaryanaHimachal",
@@ -387,8 +387,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd"
     },
     {
-        "keyId": "71227e13be1944e294f364a0df062258",
-        "key": "d4b279ed9c324da7b44aedc3eb26e4b0",
+        "keyId": "dbd1de4b4a7b46468181013eb5c8e51a",
+        "key": "517ab778f71344c7623f076c5ba3e489",
         "name": "ZEE PUNJABI",
         "id": "9624890",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZEEPUNJABI",
@@ -396,8 +396,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd"
     },
     {
-        "keyId": "79430dcd3d5546e69a8153cc8ae6d65c",
-        "key": "7e95df0d1aef3bd073096cc6338968d7",
+        "keyId": "06dcb1f7b2164905bcd92ec5ae708e31",
+        "key": "b6b0c09cbcae2d8567ec91e96626870c",
         "name": "Zee Sarthak",
         "id": "9487093",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeSarthak",
@@ -405,8 +405,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd"
     },
     {
-        "keyId": "2ad35e2092d6491d97c9c49ce042b124",
-        "key": "46b8fc6f3886e9e44dedb617a0144291",
+        "keyId": "2517d471721c4f7cb3d0f42cb96a4eb6",
+        "key": "cfad9e9a57a9a90d8b3e025eb06c56f3",
         "name": "Zee Talkies HD",
         "id": "9487089",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeTalkiesHD",
@@ -414,8 +414,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd"
     },
     {
-        "keyId": "44bfebc8f59f435e8caab70b66225fea",
-        "key": "f72e481c26a122302825751c3193ede4",
+        "keyId": "2818dd8b5acf489ea85c0950e8643f07",
+        "key": "ffba3673178f960108e3881b68cad093",
         "name": "Zee Tamil HD",
         "id": "9624892",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeTamilHD",
@@ -423,8 +423,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd"
     },
     {
-        "keyId": "3e5baf7324994196882138f19573dbc4",
-        "key": "4e258c29231cd7eda720656e85c142f3",
+        "keyId": "4a252e0eae7744c2beecfe2e6228e1af",
+        "key": "e5da7900ef1ab96ad721fa08c7f713a5",
         "name": "Zee Telugu HD",
         "id": "9624891",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeTeluguHD",
@@ -432,8 +432,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd"
     },
     {
-        "keyId": "fcdb190519d3486ba1cd18eededdc0ec",
-        "key": "7704c99473d6e7e99cb468531d9c0b33",
+        "keyId": "1ad8757da8bf4a39ac927a5c2ad45418",
+        "key": "11e79438f722b8f52725e42facdffea0",
         "name": "Zee Thirai",
         "id": "9649000",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeThirai",
@@ -441,8 +441,8 @@
         "url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd"
     },
     {
-        "keyId": "ddbda2cdfacf4ac19ba4e3226f43bfbe",
-        "key": "6f6d468ab670b348071eed00dcc24b5d",
+        "keyId": "8a7dcb8e358949a69939675b9058604b",
+        "key": "84db460805af60d7ce692adefff80d0a",
         "name": "ZEE TV HD",
         "id": "9487083",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZEETVHD",
@@ -450,8 +450,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd"
     },
     {
-        "keyId": "dabe73776a9a4d05bc402fac5b821056",
-        "key": "9116032a008b9d53046a5953c1947e60",
+        "keyId": "09bd1ae05a97400fa83178d9b258a7c6",
+        "key": "00ec81896f46c3193722c0685e005c72",
         "name": "Zee Yuva",
         "id": "9624888",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeYuva",
@@ -459,8 +459,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd"
     },
     {
-        "keyId": "d3ff708140214101ad24de7b77626623",
-        "key": "36ae9a4610486355a2b9ee7b3d61d267",
+        "keyId": "72982424b26148b08b87b9d9407ddbb8",
+        "key": "959e111b70501d9bd2380209b750acfd",
         "name": "Zee Zest",
         "id": "9650645",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeZest",
@@ -468,8 +468,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd"
     },
     {
-        "keyId": "7520874808f64b6abbe6d042346aaedd",
-        "key": "9d42d2a4773dd64107599b4d361bdae0",
+        "keyId": "d8de5a9aa88240f9bc498b0a13cd99bf",
+        "key": "57c4e1257acf198f82c7eec9eb4b5cbc",
         "name": "Zing",
         "id": "9487091",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zing",
@@ -477,8 +477,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd"
     },
     {
-        "keyId": "bf7586ab83c747fbad5f4087cf5e755e",
-        "key": "4ba7949e669be4ec70da28300bd6c162",
+        "keyId": "d77e872e8ee44f3b975944078968e6a7",
+        "key": "22922429644f6d738b22e9160bf3c84a",
         "name": "Zoom",
         "id": "9487084",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zoom",
