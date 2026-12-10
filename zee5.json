@@ -54,8 +54,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
-        "keyId": "bb391f8f61234320ade7d88782b66502",
-        "key": "4153d88e13ff79f687d68509cd59b29f",
+        "keyId": "48b899209541472e8c4e8cf006cbbbc1",
+        "key": "60e6923ceea37d34ee8992528a44aa6a",
         "name": "Anmol Cinema 2",
         "id": "9624885",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AnmolCinema2",
@@ -198,8 +198,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
-        "keyId": "0e00ae1e679f4486a491a70a7ffa0eb8",
-        "key": "fff251efc2a427bd3200be1918783e66",
+        "keyId": "3a2578558df04ab6bf0c14ce5bdef3b4",
+        "key": "8a7e5bddf49eea2c969534d8d18cd224",
         "name": "Zee Action",
         "id": "9487052",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAction",
@@ -212,7 +212,7 @@
         "name": "Zee Anmol",
         "id": "9487051",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmol",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4ec3fd623663486c91b92d5b2c7cc9b8/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd"
     },
     {
@@ -369,8 +369,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
-        "keyId": "9c48d2cd373d46e184871329ad472919",
-        "key": "c919d95c493d4f96d93d2ce25d2632be",
+        "keyId": "0c164d16a1fe4b22b0bda5fb7529c8a4",
+        "key": "fb4de476140fe4e462c7e1402aebd20d",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
