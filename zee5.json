@@ -54,8 +54,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
-        "keyId": "48b899209541472e8c4e8cf006cbbbc1",
-        "key": "60e6923ceea37d34ee8992528a44aa6a",
+        "keyId": "7c15592e729d46b1903452580aafc33f",
+        "key": "0ebef916d9f0dd9952dac85d91a784b6",
         "name": "Anmol Cinema 2",
         "id": "9624885",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AnmolCinema2",
@@ -198,8 +198,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
-        "keyId": "3a2578558df04ab6bf0c14ce5bdef3b4",
-        "key": "8a7e5bddf49eea2c969534d8d18cd224",
+        "keyId": "b4192f5f395c4695b75eb605f87f6fff",
+        "key": "41c9a917fba4d308d9792503aa3b0aa0",
         "name": "Zee Action",
         "id": "9487052",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAction",
@@ -369,12 +369,12 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
-        "keyId": "0c164d16a1fe4b22b0bda5fb7529c8a4",
-        "key": "fb4de476140fe4e462c7e1402aebd20d",
+        "keyId": "719ec6d2d0414cdb81191056e491149d",
+        "key": "cfbbb76afc49fbbb8b22c3dc6af39814",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d048d81770964b929d4dc3b32a2cc903/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
@@ -397,7 +397,7 @@
     },
     {
         "keyId": "3b6f6b865f804be18c526b26fd3ef45b",
-        "key": "373cad2f40887b6dc326a20543d3ce90",
+        "key": "12c283d5aff180148d442b370ea07845",
         "name": "Zee Sarthak",
         "id": "9487093",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeSarthak",
@@ -437,7 +437,7 @@
         "name": "Zee Thirai",
         "id": "9649000",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeThirai",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/52a61ca3a8d0466492b16fe324dfe66c/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",
         "url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd"
     },
     {
