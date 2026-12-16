@@ -54,8 +54,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
-        "keyId": "ac34fdbdf73a4ad5978568001537b571",
-        "key": "67c63d10575c3a48650b3e4b4767cc18",
+        "keyId": "d397e378864040ef82c4f0dcad0819ec",
+        "key": "f7d992df86e35426537f54e7524f1596",
         "name": "Anmol Cinema 2",
         "id": "9624885",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AnmolCinema2",
@@ -90,15 +90,6 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_National/hls_fta/DD_National.m3u8"
     },
     {
-        "keyId": "1eebce4738f344f3ab53012f04f60bb0",
-        "key": "74e11f6ee2bfaab028b2ecee620403ee",
-        "name": "ET Now",
-        "id": "9487081",
-        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ETNow",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/81f431adc0714cff84be95b33d9b1b83/version/0",
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd"
-    },
-    {
         "keyId": "",
         "key": "",
         "name": "Fakt Marathi",
@@ -122,7 +113,7 @@
         "name": "News Nation",
         "id": "9487062",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=NewsNation",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f3a155fb958343ffb9ad9f0876c592f5/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9c50bb3d0a9341a1a631f1423591afef/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/News_Nation/hls_fta/News_Nation.m3u8"
     },
     {
@@ -198,8 +189,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
-        "keyId": "352255274a9e4c55a0199d8978741276",
-        "key": "067f881bd0dda7c74206415bb5dfd750",
+        "keyId": "d61619263d4149b7874787772ca19d7c",
+        "key": "8395492475aa12c2dcefa5c6d9090671",
         "name": "Zee Action",
         "id": "9487052",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAction",
@@ -369,8 +360,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
-        "keyId": "7b48db3802fb4888a493b828917a919b",
-        "key": "92408a7ba1c83ae8b8c824a45b946d18",
+        "keyId": "e7185a68d61944d2805ffc82bd7099cd",
+        "key": "e00256968407eed90bbf6f03cc619f6b",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
@@ -475,14 +466,5 @@
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zing",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd"
-    },
-    {
-        "keyId": "414c70c0b85344af91617f731a2e43e6",
-        "key": "c9c110a84c16a855a6fabd6c0f4eab6b",
-        "name": "Zoom",
-        "id": "9487084",
-        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zoom",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f84de3464c0a4609ac222605bd3b3bfe/version/0",
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/dash/Zoom.mpd"
     }
 ]
