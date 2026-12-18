@@ -54,8 +54,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
-        "keyId": "d397e378864040ef82c4f0dcad0819ec",
-        "key": "f7d992df86e35426537f54e7524f1596",
+        "keyId": "ded397aa21564982b6fb25259d915645",
+        "key": "e61670b752e0445ddf6e0cef24733a87",
         "name": "Anmol Cinema 2",
         "id": "9624885",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AnmolCinema2",
@@ -189,8 +189,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
-        "keyId": "d61619263d4149b7874787772ca19d7c",
-        "key": "8395492475aa12c2dcefa5c6d9090671",
+        "keyId": "f18c7a48843a438683bf684d6f9d55c5",
+        "key": "408ef8b3cbb87ef169e3d5512d671462",
         "name": "Zee Action",
         "id": "9487052",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAction",
@@ -360,8 +360,8 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
-        "keyId": "e7185a68d61944d2805ffc82bd7099cd",
-        "key": "e00256968407eed90bbf6f03cc619f6b",
+        "keyId": "c5c6500220c248d3890155f0eedcf4b7",
+        "key": "9cf0fdb95fc7ea578a14fd781f5426db",
         "name": "Zee Power",
         "id": "9649339",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeePower",
