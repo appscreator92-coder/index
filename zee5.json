@@ -181,7 +181,7 @@
     },
     {
         "keyId": "a925503d66074b938de915a26091f3b7",
-        "key": "b70a37c39cac79bb13cb82393f6f82d1",
+        "key": "ebdabfefddb407f8759eb251ddae270a",
         "name": "Zee 24 GHANTA",
         "id": "9487065",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=Zee24GHANTA",
@@ -214,15 +214,6 @@
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmolCinema",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd"
-    },
-    {
-        "keyId": "6b0647d8e6274016b3b365857216ca03",
-        "key": "6f128527fee5f77228b1ca5d2c0e37bf",
-        "name": "Zee Bangla HD",
-        "id": "9504796",
-        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBanglaHD",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0",
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd"
     },
     {
         "keyId": "b1ba654eb73b4596bd961ab2926d79d0",
