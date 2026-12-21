@@ -54,6 +54,15 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
+        "keyId": "616b00f350744c0db3a91a6a50641ac0",
+        "key": "0a05f9b010ca7fd600d4c777625ca408",
+        "name": "Adithya TV",
+        "id": "9883844",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=AdithyaTV",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1d5913347ad04179823edd9cb716b981/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Adithya_TV/dash/Adithya_TV.mpd"
+    },
+    {
         "keyId": "f6ade91d23794fd08ca1a8401e16796b",
         "key": "9d4de2ac959ee0af5c906ad20b5a2fb5",
         "name": "Anmol Cinema 2",
@@ -70,6 +79,24 @@
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=BigMagic",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd"
+    },
+    {
+        "keyId": "828f07df9de644cfa94690ee824b06de",
+        "key": "39558d38c8b1a380a57a02ac0736c9da",
+        "name": "Chintu TV",
+        "id": "9883843",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ChintuTV",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/7a1f3bb6088e4829836a5a14f5f56fcd/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Chintu_TV/dash/Chintu_TV.mpd"
+    },
+    {
+        "keyId": "3de889b77afa4de2a15147d47ed9a8d1",
+        "key": "5a16d00855f42c22a19f517ae4aa37d8",
+        "name": "Chutti TV",
+        "id": "9883858",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ChuttiTV",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/831cbd0ebd214d4bb25f4b733d11b7ba/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Chutti_TV/dash/Chutti_TV.mpd"
     },
     {
         "keyId": "",
@@ -97,6 +124,33 @@
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=FaktMarathi",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/hls_fta/Fakt_Marathi.m3u8"
+    },
+    {
+        "keyId": "84e55dfcad44414fb05aad0aadc6ba6c",
+        "key": "8842e9d26099a281292080f487381b67",
+        "name": "Kochu TV",
+        "id": "9883846",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=KochuTV",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/598a11b6baa54b2b8cfa93fe302b19ff/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Kochu_TV/dash/Kochu_TV.mpd"
+    },
+    {
+        "keyId": "96bda453bb8b43979fab2a4738be0f9b",
+        "key": "632a3be7281f5dfbeb4d41c3634d9bd7",
+        "name": "KTV HD",
+        "id": "9883857",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=KTVHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6c24325ca03a4d9ca662f508b0a90e55/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/K_TV_HD/dash/K_TV_HD.mpd"
+    },
+    {
+        "keyId": "dca379c2e322482c88d98037e22a09e5",
+        "key": "2d4a8831579946fe8d86c4c25b0b859e",
+        "name": "Kushi TV",
+        "id": "9883841",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=KushiTV",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b3d28983190249758d5d862b1c932f01/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Kushi_TV/dash/Kushi_TV.mpd"
     },
     {
         "keyId": "",
@@ -153,6 +207,186 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8"
     },
     {
+        "keyId": "",
+        "key": "",
+        "name": "Sun Bangla HD",
+        "id": "9883866",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunBanglaHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/25bae086e9d8413eb583454391b7d81e/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8"
+    },
+    {
+        "keyId": "bab28959ed7245589de8bdfe94540dcc",
+        "key": "1f5d7634b4d90471724a4fa9cb8a182b",
+        "name": "Sun Bangla HD",
+        "id": "9883860",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunBanglaHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1d9dd56dd2c1426b913e1e71aacd4022/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/dash/Sun_Bangla_HD.mpd"
+    },
+    {
+        "keyId": "87b9e55694924ef487cf1b4ec95fa792",
+        "key": "96a0fdeb98534b6cdf0b3282f4d1a99f",
+        "name": "Sun Gemini Comedy",
+        "id": "9883849",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunGeminiComedy",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/7292ade2af1f4df58fa5623134be09ef/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Gemini_Comedy/dash/Sun_Gemini_Comedy.mpd"
+    },
+    {
+        "keyId": "09ab1595e8064142957a57f2a184025c",
+        "key": "a321a8782c958e693c3fed496a286f6b",
+        "name": "Sun Gemini Life",
+        "id": "9883855",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunGeminiLife",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fcd9701684414f60b0cdc51e90d76f02/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Gemini_Life/dash/Sun_Gemini_Life.mpd"
+    },
+    {
+        "keyId": "645f6f8a71bd49ffa74f4e4bdc126c1a",
+        "key": "dc46917116754f053d1a41904ee9b112",
+        "name": "Sun Gemini Movies HD",
+        "id": "9883850",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunGeminiMoviesHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/89308750c17c4f639df31dbd1f7f63bb/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Gemini_Movies_HD/dash/Sun_Gemini_Movies_HD.mpd"
+    },
+    {
+        "keyId": "2986b574c63946129543e026cd600206",
+        "key": "78bf5108e28e400a80c7c5b65676bbe2",
+        "name": "Sun Gemini Music HD",
+        "id": "9883856",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunGeminiMusicHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/802c523b76824b688614418b9e11a288/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Gemini_Music_HD/dash/Sun_Gemini_Music_HD.mpd"
+    },
+    {
+        "keyId": "3cfcaacce5bc4a6ca7353d4fe3ece5cf",
+        "key": "5b0b973529c7902e4fc931c2ea7d8a94",
+        "name": "Sun Gemini TV HD",
+        "id": "9883854",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunGeminiTVHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/de662401a87540048b440563e507ef6c/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/SUN_GEMINI_HD/dash/SUN_GEMINI_HD.mpd"
+    },
+    {
+        "keyId": "bc53d5af44ac439682056dace8a2fb4b",
+        "key": "d67c5dbd1acfbc041387fd7d415537b1",
+        "name": "Sun Life",
+        "id": "9883838",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunLife",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5954ad9007ec468ea4f45b1ea7893f21/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Life/dash/Sun_Life.mpd"
+    },
+    {
+        "keyId": "50b754dd1b1540418210739175cde3db",
+        "key": "e4d2575e474171748b82e1c584c880d6",
+        "name": "Sun Marathi HD",
+        "id": "9883862",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunMarathiHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/47a3820b80c4465daeea2a55bed38f5d/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Marathi_HD/dash/Sun_Marathi_HD.mpd"
+    },
+    {
+        "keyId": "4ce0516c968242e4b21ad6c473fc9ddf",
+        "key": "67acec1f19de89646fe9b0be7f4e1e91",
+        "name": "Sun Music HD",
+        "id": "9883847",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunMusicHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/53945d0ff5744fa9828d0a42ca08a819/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Music_HD/dash/Sun_Music_HD.mpd"
+    },
+    {
+        "keyId": "b3e48e53e1a144d6b3fcc86c99272ebb",
+        "key": "4f5b51efcb41a15e8a4550c85ee5f761",
+        "name": "Sun News",
+        "id": "9883851",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunNews",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d57f6af4cd414d0fa2957be264cc3676/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_News/dash/Sun_News.mpd"
+    },
+    {
+        "keyId": "81c378b6e0f0462883206bac7177a3ac",
+        "key": "6430ca5708ac15b6b820b39a8734e89d",
+        "name": "Sun Surya Comedy",
+        "id": "9883845",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunSuryaComedy",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/612dd7269a944e92983046dc46aa5eeb/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Surya_Comedy/dash/Sun_Surya_Comedy.mpd"
+    },
+    {
+        "keyId": "fbb7555959a945ce949dfad61a9c714f",
+        "key": "299f14744a797be03323bd618501bd64",
+        "name": "Sun Surya Movies",
+        "id": "9883848",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunSuryaMovies",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d0ca7f1a1df24b5999109b282ac344c4/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Surya_Movies/dash/Sun_Surya_Movies.mpd"
+    },
+    {
+        "keyId": "864d9bb072e14ed8b56c633af6e9ca9f",
+        "key": "f9ab0e75d8d13b091d0bbd60927cd486",
+        "name": "Sun Surya Music",
+        "id": "9883840",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunSuryaMusic",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8c40b93a91cc4f9cb217baf364b02686/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Surya_Music/dash/Sun_Surya_Music.mpd"
+    },
+    {
+        "keyId": "db2c7ddd269347dbab9f63b6925d3acb",
+        "key": "89350b90792ee4cc2d903356d0aa0f98",
+        "name": "Sun Surya TV HD",
+        "id": "9883861",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunSuryaTVHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e4f31eee4a0c4e05968a868495ebfe33/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Surya_HD/dash/Sun_Surya_HD.mpd"
+    },
+    {
+        "keyId": "c31be284413049eaa34786246269d300",
+        "key": "b9dde55b65b3226eee319d2e65ddfb00",
+        "name": "Sun TV HD",
+        "id": "9883863",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunTVHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1b3245c9a66246dfab42a8906ea31cf0/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_TV_HD/dash/Sun_TV_HD.mpd"
+    },
+    {
+        "keyId": "3f431714ed92492ea4f76e629d0ccf05",
+        "key": "00e6fcae6e5d2209dda27d919c2c406b",
+        "name": "Sun Udaya Comedy",
+        "id": "9883839",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunUdayaComedy",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4068db3555e946b0b2c466e078b00a49/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Udaya_Comedy/dash/Sun_Udaya_Comedy.mpd"
+    },
+    {
+        "keyId": "c7a922f35fd44adea43cbac14fd2a344",
+        "key": "9381a4ab6e2d7cfa923b65b755721ce0",
+        "name": "Sun Udaya Movies",
+        "id": "9883853",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunUdayaMovies",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/29de5ccbea2b47df9cc7191cc736b6fd/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Udaya_Movies/dash/Sun_Udaya_Movies.mpd"
+    },
+    {
+        "keyId": "31429be438b94e918bc055fc2ae04e45",
+        "key": "3b1696b97ee42b84b5ab3a88f48787db",
+        "name": "Sun Udaya TV HD",
+        "id": "9883859",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunUdayaTVHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f7a910a0caff494396527bdfaf13dfcf/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Udaya_HD/dash/Sun_Udaya_HD.mpd"
+    },
+    {
+        "keyId": "8a0e589ba6c843efa2c250a0e77f4855",
+        "key": "e2553f0e7cf949d25ec18bd347d55cc1",
+        "name": "Udaya Music",
+        "id": "9883852",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=UdayaMusic",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a62c1c66883442ec97dee8e6bba81495/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Udaya_Music/dash/Sun_Udaya_Music.mpd"
+    },
+    {
         "keyId": "4f60231040b2401a871fe6bc91879783",
         "key": "b6424cc50017dabedc6bda98ef9f00bc",
         "name": "Unite8 Sports 1 HD",
@@ -198,15 +432,6 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
-        "keyId": "a95a4dcfeae448f0af4480cafd7eddcb",
-        "key": "22e1dc58a28de05982f2c8e257e4382a",
-        "name": "Zee Anmol",
-        "id": "9487051",
-        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmol",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0",
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd"
-    },
-    {
         "keyId": "1b66c1e1a4ac44028814844bba4baef8",
         "key": "376c98996dff3f8c260954f343c36643",
         "name": "Zee Anmol Cinema",
@@ -214,6 +439,15 @@
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeAnmolCinema",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd"
+    },
+    {
+        "keyId": "be58b735da3f4778b5f57c1ec3f1e64b",
+        "key": "fce12cf285653d7f428b65d1d65990ae",
+        "name": "Zee Bangla HD",
+        "id": "9504796",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBanglaHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd"
     },
     {
         "keyId": "2db0d34738494688a6583044477e16f5",
@@ -248,7 +482,7 @@
         "name": "Zee Biskope",
         "id": "9624887",
         "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=ZeeBiskope",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/097a839840ae4dd3acde3233b9a05a78/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0",
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd"
     },
     {
