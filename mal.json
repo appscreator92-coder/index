@@ -693,6 +693,13 @@
         "link": "https://cdn.pishow.tv/ott/live/1629/master.m3u8"
     },
     {
+        "id": 108,
+        "logo": "https://bhoomtv.me/wp-content/uploads/2026/12/Glossy-Malayalam-Logo-in-Neon-Streaks-1-200x300.png",
+        "group": "Local",
+        "name": "AMMA",
+        "link": "https://live.applelive.in/ammavision/ammavision/index.m3u8"
+    },
+    {
         "id": 107,
         "logo": "https://bhoomtv.me/wp-content/uploads/2025/08/ChatGPT-Image-Oct-28-2025-09_48_19-AM-1-200x300.png",
         "group": "Kids",
