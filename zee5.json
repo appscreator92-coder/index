@@ -207,6 +207,15 @@
         "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8"
     },
     {
+        "keyId": "",
+        "key": "",
+        "name": "Sun Bangla HD",
+        "id": "9883911",
+        "idx1": "https://hdlivetv.gt.tc/livetv/tv/zee5/zee5.php?id=SunBanglaHD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/06c21cca6e174ad993700e8b81d7012c/version/0",
+        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8"
+    },
+    {
         "keyId": "489c249d6e4e40b6a241db1fed9214be",
         "key": "c17b234799eef830c894a4cfa8648ff0",
         "name": "Sun Gemini Comedy",
